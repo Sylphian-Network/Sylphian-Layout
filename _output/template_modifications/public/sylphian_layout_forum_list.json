@@ -1,0 +1,9 @@
+{
+    "template": "forum_list",
+    "description": "Adds `Forum list: Under Category X`",
+    "execution_order": 10,
+    "enabled": true,
+    "action": "str_replace",
+    "find": "<xf:macro id=\"node_list\" arg-children=\"!\" arg-extras=\"!\" arg-depth=\"1\">\n\t<xf:css src=\"node_list.less\" />\n\t<xf:foreach loop=\"$children\" key=\"$id\" value=\"$child\">\n\t\t<xf:macro id=\"node_list_entry\"\n\t\t\targ-node=\"{$child.record}\"\n\t\t\targ-extras=\"{$extras.{$id}}\"\n\t\t\targ-children=\"{$child.children}\"\n\t\t\targ-childExtras=\"{$extras}\"\n\t\t\targ-depth=\"{$depth}\" />\n\t</xf:foreach>\n</xf:macro>",
+    "replace": "<xf:macro id=\"node_list\" arg-children=\"!\" arg-extras=\"!\" arg-depth=\"1\">\n\t<xf:css src=\"node_list.less\" />\n\t<xf:foreach loop=\"$children\" key=\"$id\" value=\"$child\">\n\t\t<xf:macro id=\"node_list_entry\"\n\t\t\targ-node=\"{$child.record}\"\n\t\t\targ-extras=\"{$extras.{$id}}\"\n\t\t\targ-children=\"{$child.children}\"\n\t\t\targ-childExtras=\"{$extras}\"\n\t\t\targ-depth=\"{$depth}\" />\n\n\t\t<xf:if is=\"$child.record.node_id == property('sylphian_layout_category_x')\">\n\t\t\t<xf:widgetpos id=\"sylphian_layout_forum_list_under_category_x\" />\n\t\t</xf:if>\n\t</xf:foreach>\n</xf:macro>"
+}

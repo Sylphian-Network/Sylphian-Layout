@@ -1,0 +1,80 @@
+{
+    "guest_widget_paragraph.txt": {
+        "global_cache": false,
+        "version_id": 1000020,
+        "version_string": "1.0.2",
+        "hash": "17bb4772566590964006881b99d8145f"
+    },
+    "guest_widget_site_warning.txt": {
+        "global_cache": false,
+        "version_id": 1000020,
+        "version_string": "1.0.2",
+        "hash": "e50b0b19f32cf7024c07a5671d68320f"
+    },
+    "guest_widget_title.txt": {
+        "global_cache": false,
+        "version_id": 1000010,
+        "version_string": "1.0.0 Alpha",
+        "hash": "ac767da7235ef3ef6e6644bf331aa80b"
+    },
+    "style_prop.publicOnionLogoUrl.txt": {
+        "global_cache": false,
+        "version_id": 1000020,
+        "version_string": "1.0.2",
+        "hash": "b808a1fb614f79711113152594f76ac8"
+    },
+    "style_prop.sylphian_layout_category_x.txt": {
+        "global_cache": false,
+        "version_id": 1000040,
+        "version_string": "1.0.4",
+        "hash": "a8ad959c21c263cbbeddfcfc9da67481"
+    },
+    "style_prop_desc.publicOnionLogoUrl.txt": {
+        "global_cache": false,
+        "version_id": 1000020,
+        "version_string": "1.0.2",
+        "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "style_prop_desc.sylphian_layout_category_x.txt": {
+        "global_cache": false,
+        "version_id": 1000040,
+        "version_string": "1.0.4",
+        "hash": "f873df596bcc4fee1bbe5f669b8f3603"
+    },
+    "style_prop_group.sylphian_layout.txt": {
+        "global_cache": false,
+        "version_id": 1000040,
+        "version_string": "1.0.4",
+        "hash": "31110bf57c42060738596e777f068061"
+    },
+    "style_prop_group_desc.sylphian_layout.txt": {
+        "global_cache": false,
+        "version_id": 1010010,
+        "version_string": "1.1.0 Alpha",
+        "hash": "a723213ce1a9e8d3034c4f1d12b33a37"
+    },
+    "widget_def.syl_guest_widget.txt": {
+        "global_cache": false,
+        "version_id": 1000010,
+        "version_string": "1.0.0 Alpha",
+        "hash": "132f16329b9f03d3c472b00c4b27939b"
+    },
+    "widget_def_desc.syl_guest_widget.txt": {
+        "global_cache": false,
+        "version_id": 1000010,
+        "version_string": "1.0.0 Alpha",
+        "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "widget_pos.sylphian_layout_forum_list_under_category_x.txt": {
+        "global_cache": false,
+        "version_id": 1000040,
+        "version_string": "1.0.4",
+        "hash": "a8ad959c21c263cbbeddfcfc9da67481"
+    },
+    "widget_pos_desc.sylphian_layout_forum_list_under_category_x.txt": {
+        "global_cache": false,
+        "version_id": 1000040,
+        "version_string": "1.0.4",
+        "hash": "20c77faa8c7f62701be8e90dc3988719"
+    }
+}

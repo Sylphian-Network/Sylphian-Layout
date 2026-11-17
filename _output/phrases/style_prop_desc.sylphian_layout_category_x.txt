@@ -1,0 +1,1 @@
+Type in the category id you want the widget position `Forum list: Under Category X` to render <b>under</b>.

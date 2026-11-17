@@ -1,0 +1,12 @@
+{
+    "admin/widget_def_options_syl_guest_widget.html": {
+        "version_id": 1000010,
+        "version_string": "1.0.0 Alpha",
+        "hash": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "public/syl_guest_widget.html": {
+        "version_id": 1000020,
+        "version_string": "1.0.2",
+        "hash": "82a4cddfe546220e1211eecd215a039d"
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "template": "PAGE_CONTAINER",
+    "description": "Modify the logo to use the addons onion logo setting.",
+    "execution_order": 11,
+    "enabled": true,
+    "action": "str_replace",
+    "find": "\t\t\t\t<div class=\"p-header-logo p-header-logo--image\">\n\t\t\t\t\t<a href=\"{{ ($xf.options.logoLink && $xf.homePageUrl) ? $xf.homePageUrl : link('index') }}\">\n\t\t\t\t\t\t<xf:macro id=\"style_variation_macros::picture\"\n\t\t\t\t\t\t\targ-property=\"publicLogoUrl\"\n\t\t\t\t\t\t\targ-propertyRetina=\"publicLogoUrl2x\"\n\t\t\t\t\t\t\targ-width=\"{{ property('publicLogoWidth') }}\"\n\t\t\t\t\t\t\targ-height=\"{{ property('publicLogoHeight') }}\"\n\t\t\t\t\t\t\targ-alt=\"{$xf.options.boardTitle}\" />\n\t\t\t\t\t</a>\n\t\t\t\t</div>",
+    "replace": "<div class=\"p-header-logo p-header-logo--image\">\n    <a href=\"{{ ($xf.options.logoLink && $xf.homePageUrl) ? $xf.homePageUrl : link('index') }}\">\n        <xf:if is=\"{{ contains($xf.request.getServer('HTTP_HOST'), '.onion') }}\">\n            <xf:macro id=\"style_variation_macros::picture\"\n                      arg-property=\"publicOnionLogoUrl\"\n                      arg-propertyRetina=\"publicOnionLogoUrl2x\"\n                      arg-width=\"{{ property('publicLogoWidth') }}\"\n                      arg-height=\"{{ property('publicLogoHeight') }}\"\n                      arg-alt=\"{$xf.options.boardTitle}\" />\n            <xf:else />\n            <xf:macro id=\"style_variation_macros::picture\"\n                      arg-property=\"publicLogoUrl\"\n                      arg-propertyRetina=\"publicLogoUrl2x\"\n                      arg-width=\"{{ property('publicLogoWidth') }}\"\n                      arg-height=\"{{ property('publicLogoHeight') }}\"\n                      arg-alt=\"{$xf.options.boardTitle}\" />\n        </xf:if>\n    </a>\n</div>"
+}

@@ -1,0 +1,9 @@
+{
+    "template": "PAGE_CONTAINER",
+    "description": "Modify the small logo to use the addons onion logo setting.",
+    "execution_order": 10,
+    "enabled": true,
+    "action": "str_replace",
+    "find": "\t\t\t\t<div class=\"p-nav-smallLogo\">\n\t\t\t\t\t<a href=\"{{ ($xf.options.logoLink && $xf.homePageUrl) ? $xf.homePageUrl : link('index') }}\">\n\t\t\t\t\t\t<xf:macro id=\"style_variation_macros::picture\"\n\t\t\t\t\t\t\targ-property=\"publicLogoUrl\"\n\t\t\t\t\t\t\targ-property2x=\"publicLogoUrl2x\"\n\t\t\t\t\t\t\targ-width=\"{{ property('publicLogoWidth') }}\"\n\t\t\t\t\t\t\targ-height=\"{{ property('publicLogoHeight') }}\"\n\t\t\t\t\t\t\targ-alt=\"{$xf.options.boardTitle}\" />\n\t\t\t\t\t</a>\n\t\t\t\t</div>",
+    "replace": "\t\t\t\t<div class=\"p-nav-smallLogo\">\n\t\t\t\t\t<a href=\"{{ ($xf.options.logoLink && $xf.homePageUrl) ? $xf.homePageUrl : link('index') }}\">\n\t\t\t\t\t<xf:if is=\"{{ contains($xf.request.getServer('HTTP_HOST'), '.onion') }}\">\n\t\t\t\t\t\t<xf:macro id=\"style_variation_macros::picture\"\n\t\t\t\t\t\t\t\t  arg-property=\"publicOnionLogoUrl\"\n\t\t\t\t\t\t\t\t  arg-property2x=\"publicOnionLogoUrl2x\"\n\t\t\t\t\t\t\t\t  arg-width=\"{{ property('publicLogoWidth') }}\"\n\t\t\t\t\t\t\t\t  arg-height=\"{{ property('publicLogoHeight') }}\"\n\t\t\t\t\t\t\t\t  arg-alt=\"{$xf.options.boardTitle}\" />\n\t\t\t\t\t\t<xf:else />\n\t\t\t\t\t\t<xf:macro id=\"style_variation_macros::picture\"\n\t\t\t\t\t\t\t\t  arg-property=\"publicLogoUrl\"\n\t\t\t\t\t\t\t\t  arg-property2x=\"publicLogoUrl2x\"\n\t\t\t\t\t\t\t\t  arg-width=\"{{ property('publicLogoWidth') }}\"\n\t\t\t\t\t\t\t\t  arg-height=\"{{ property('publicLogoHeight') }}\"\n\t\t\t\t\t\t\t\t  arg-alt=\"{$xf.options.boardTitle}\" />\n\t\t\t\t\t</xf:if>\n\t\t\t\t\t</a>\n\t\t\t\t</div>\n"
+}

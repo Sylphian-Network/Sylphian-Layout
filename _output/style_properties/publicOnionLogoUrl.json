@@ -1,0 +1,17 @@
+{
+    "group_name": "basic",
+    "title": "Onion Logo URL",
+    "description": "",
+    "property_type": "value",
+    "css_components": [],
+    "value_type": "string",
+    "value_parameters": "asset=logo",
+    "has_variations": true,
+    "depends_on": "",
+    "value_group": "logo",
+    "property_value": {
+        "default": "data/assets/logo_default/FINALONIONLOGOBLACK.png",
+        "alternate": "data/assets/logo_alternate/FINALONIONLOGOWHITE.png"
+    },
+    "display_order": 102
+}

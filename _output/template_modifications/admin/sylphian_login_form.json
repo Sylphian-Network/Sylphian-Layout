@@ -1,0 +1,9 @@
+{
+    "template": "login_form",
+    "description": "Changes hard coded Xenforo logo to dynamic logo.",
+    "execution_order": 10,
+    "enabled": true,
+    "action": "str_replace",
+    "find": "\t\t<div><a href=\"{$xf.options.boardUrl}\"><img src=\"{{ base_url('styles/default/xenforo/xenforo-logo.svg') }}\"\n\t\t\twidth=\"100\" height=\"36\" alt=\"XenForo Ltd.\" /></a></div>",
+    "replace": "\t\t<div style=\"text-align: center;\"><a href=\"{$xf.options.boardUrl}\"><img src=\"{{ base_url('data/assets/logo_alternate/FINALLOGOWHITE.png') }}\"\n\t\t\twidth=\"100\" height=\"36\" alt=\"Sylphian\" /></a></div>"
+}

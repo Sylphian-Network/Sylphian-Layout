@@ -1,0 +1,14 @@
+{
+    "group_name": "sylphian_layout",
+    "title": "Forum list: Under Category X",
+    "description": "Type in the category id you want the widget position `Forum list: Under Category X` to render <b>under</b>.",
+    "property_type": "value",
+    "css_components": [],
+    "value_type": "number",
+    "value_parameters": "min=1",
+    "has_variations": false,
+    "depends_on": "",
+    "value_group": "Widget",
+    "property_value": "1",
+    "display_order": 1
+}
