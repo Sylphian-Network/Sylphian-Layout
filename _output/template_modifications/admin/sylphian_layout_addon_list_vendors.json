@@ -1,0 +1,9 @@
+{
+    "template": "addon_list",
+    "description": "Groups installed add-ons into collapsible vendor sections.",
+    "execution_order": 10,
+    "enabled": true,
+    "action": "str_replace",
+    "find": "\t\t<xf:macro id=\"addon_list_macros::addon_list_block\"\n\t\t\targ-addOns=\"{$installed}\"\n\t\t\targ-heading=\"{{ phrase('installed_add_ons') }}\" />",
+    "replace": "\t\t<xf:macro id=\"sylphian_layout_addon_list_vendors::vendor_blocks\"\n\t\t\targ-installedByVendor=\"{$installedByVendor}\" />"
+}

@@ -1,0 +1,9 @@
+{
+    "template": "addon_list_macros",
+    "description": "Lets the add-on filter hide vendor groups with no matching add-ons.",
+    "execution_order": 10,
+    "enabled": true,
+    "action": "str_replace",
+    "find": "data-search-row-group=\".block\"",
+    "replace": "data-search-row-group=\".block, .js-vendorGroup\""
+}

@@ -1,4 +1,9 @@
 {
+    "admin/sylphian_layout_addon_list_vendors.html": {
+        "version_id": 1020070,
+        "version_string": "1.2.0",
+        "hash": "6ebf0ca360fc64be4eb2f22554a9276f"
+    },
     "admin/widget_def_options_syl_guest_widget.html": {
         "version_id": 1000010,
         "version_string": "1.0.0 Alpha",

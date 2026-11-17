@@ -1,0 +1,6 @@
+{
+    "from_class": "XF\\Admin\\Controller\\AddOnController",
+    "to_class": "Sylphian\\Layout\\XF\\Admin\\Controller\\AddOnController",
+    "execute_order": 10,
+    "active": true
+}
