@@ -1,0 +1,20 @@
+{
+    "group_name": "sylphian_layout",
+    "title": "Smilie tooltip shortname",
+    "description": "The line under the name showing the text that produces the smilie, such as :like:.",
+    "property_type": "css",
+    "css_components": [
+        "text",
+        "extra"
+    ],
+    "value_type": "",
+    "value_parameters": "",
+    "has_variations": false,
+    "depends_on": "",
+    "value_group": "",
+    "property_value": {
+        "font-size": "@xf-fontSizeSmaller",
+        "extra": "opacity: .8;"
+    },
+    "display_order": 30
+}

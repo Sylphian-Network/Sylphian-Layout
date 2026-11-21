@@ -1,0 +1,31 @@
+{
+    "group_name": "sylphian_layout",
+    "title": "Smilie tooltip",
+    "description": "The box shown when hovering a smilie, emoji or reaction.",
+    "property_type": "css",
+    "css_components": [
+        "text",
+        "background",
+        "border",
+        "border_radius",
+        "padding",
+        "extra"
+    ],
+    "value_type": "",
+    "value_parameters": "",
+    "has_variations": false,
+    "depends_on": "",
+    "value_group": "",
+    "property_value": {
+        "font-size": "@xf-fontSizeSmaller",
+        "color": "contrast(@xf-borderColorHighlight)",
+        "background-color": "@xf-borderColorHighlight",
+        "border-radius": "@xf-borderRadiusMedium",
+        "padding-top": "5px",
+        "padding-right": "5px",
+        "padding-bottom": "5px",
+        "padding-left": "5px",
+        "extra": "text-align: center;"
+    },
+    "display_order": 20
+}

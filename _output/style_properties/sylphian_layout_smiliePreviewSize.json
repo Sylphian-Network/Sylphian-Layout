@@ -1,0 +1,14 @@
+{
+    "group_name": "sylphian_layout",
+    "title": "Smilie tooltip preview size",
+    "description": "The longest side of the enlarged smilie, emoji or reaction shown in its hover tooltip.",
+    "property_type": "value",
+    "css_components": [],
+    "value_type": "unit",
+    "value_parameters": "px",
+    "has_variations": false,
+    "depends_on": "",
+    "value_group": "SmilieTooltip",
+    "property_value": "64px",
+    "display_order": 10
+}
