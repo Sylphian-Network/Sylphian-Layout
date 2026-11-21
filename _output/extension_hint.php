@@ -8,8 +8,7 @@
  * @noinspection PhpMultipleClassesDeclarationsInOneFile
  */
 
-namespace Sylphian\Layout\XF\Str
+namespace Sylphian\Layout\XF\Admin\Controller
 {
-	class XFCP_EmojiFormatter extends \XF\Str\EmojiFormatter {}
-	class XFCP_Formatter extends \XF\Str\Formatter {}
+	class XFCP_AddOnController extends \XF\Admin\Controller\AddOnController {}
 }

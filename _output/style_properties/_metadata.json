@@ -4,5 +4,14 @@
     },
     "sylphian_layout_category_x.json": {
         "hash": "33393f22dd18fb34b566532be588de8f"
+    },
+    "sylphian_layout_smiliePreviewSize.json": {
+        "hash": "08be5501df40747c3e81201666f8fffe"
+    },
+    "sylphian_layout_smilieTooltip.json": {
+        "hash": "50dfa614a1ac49b7fcd523127b910cf5"
+    },
+    "sylphian_layout_smilieTooltipShortname.json": {
+        "hash": "5f1374f421f44ebfb6c1eaf00746f0ab"
     }
 }

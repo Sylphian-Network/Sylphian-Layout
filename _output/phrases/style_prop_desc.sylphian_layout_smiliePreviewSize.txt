@@ -1,0 +1,1 @@
+The longest side of the enlarged smilie, emoji or reaction shown in its hover tooltip.

@@ -43,15 +43,15 @@
     },
     "style_prop_group.sylphian_layout.txt": {
         "global_cache": false,
-        "version_id": 1000040,
-        "version_string": "1.0.4",
-        "hash": "31110bf57c42060738596e777f068061"
+        "version_id": 1030070,
+        "version_string": "1.3.0",
+        "hash": "a34d6b138832d51ee3d28add6a54c196"
     },
     "style_prop_group_desc.sylphian_layout.txt": {
         "global_cache": false,
-        "version_id": 1010010,
-        "version_string": "1.1.0 Alpha",
-        "hash": "a723213ce1a9e8d3034c4f1d12b33a37"
+        "version_id": 1030070,
+        "version_string": "1.3.0",
+        "hash": "31e9ec0420c14ab1e09e2b18aa664fb1"
     },
     "widget_def.syl_guest_widget.txt": {
         "global_cache": false,

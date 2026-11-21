@@ -1,0 +1,33 @@
+:root
+{
+	--sylSmiliePreviewSize: @xf-sylphian_layout_smiliePreviewSize;
+}
+
+.tooltip.tooltip--smilie .tooltip-content
+{
+	.xf-sylphian_layout_smilieTooltip();
+}
+
+.tooltip-arrow
+{
+	.m-tooltipArrow(xf-default(@xf-sylphian_layout_smilieTooltip--background-color, transparent), 5px, ~'.tooltip--smilie');
+}
+
+.smiliePreview-shortname
+{
+	.xf-sylphian_layout_smilieTooltipShortname();
+}
+
+.smiliePreview-image
+{
+	position: relative;
+	margin: @xf-paddingMedium auto 0;
+}
+
+.smiliePreview-scaled
+{
+	position: absolute;
+	top: 0;
+	left: 0;
+	transform-origin: 0 0;
+}
