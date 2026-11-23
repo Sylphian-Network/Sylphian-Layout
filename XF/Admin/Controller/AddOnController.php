@@ -2,11 +2,13 @@
 
 namespace Sylphian\Layout\XF\Admin\Controller;
 
-use XF\AddOn\AddOn;
+use Sylphian\Layout\Admin\GroupsAddOnsByVendor;
 use XF\Mvc\Reply\View;
 
 class AddOnController extends XFCP_AddOnController
 {
+	use GroupsAddOnsByVendor;
+
 	public function actionIndex()
 	{
 		$reply = parent::actionIndex();
@@ -17,25 +19,5 @@ class AddOnController extends XFCP_AddOnController
 		}
 
 		return $reply;
-	}
-
-	/**
-	 * @param AddOn[] $addOns
-	 *
-	 * @return array<string, AddOn[]>
-	 */
-	protected function groupAddOnsByVendor(array $addOns): array
-	{
-		$grouped = [];
-
-		foreach ($addOns AS $id => $addOn)
-		{
-			$vendor = explode('/', $id, 2)[0];
-			$grouped[$vendor][$id] = $addOn;
-		}
-
-		ksort($grouped, SORT_NATURAL | SORT_FLAG_CASE);
-
-		return $grouped;
 	}
 }
