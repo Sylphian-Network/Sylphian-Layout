@@ -1,0 +1,9 @@
+{
+    "template": "index",
+    "description": "Groups the dashboard's installed add-ons into collapsible vendor sections.",
+    "execution_order": 10,
+    "enabled": true,
+    "action": "str_replace",
+    "find": "\t\t\t\t<ul class=\"block-body block-body--collapsible {{ !is_toggled('collapse_add_ons') ? 'is-active' : '' }}\" id=\"js-collapse-add-ons\">\n\t\t\t\t\t<xf:foreach loop=\"$installedAddOns\" value=\"$addOn\">\n\t\t\t\t\t\t<xf:macro id=\"addon_list_macros::addon_list_item\" arg-addOn=\"{$addOn}\" />\n\t\t\t\t\t</xf:foreach>\n\t\t\t\t</ul>",
+    "replace": "\t\t\t\t<div class=\"block-body block-body--collapsible {{ !is_toggled('collapse_add_ons') ? 'is-active' : '' }}\" id=\"js-collapse-add-ons\">\n\t\t\t\t\t<xf:macro id=\"sylphian_layout_addon_list_vendors::vendor_groups\"\n\t\t\t\t\t\targ-installedByVendor=\"{$installedAddOnsByVendor}\" />\n\t\t\t\t</div>"
+}
