@@ -3,25 +3,30 @@
 		<div class="block">
 			<div class="block-container">
 				<h3 class="block-header">{{ phrase('installed_add_ons') }}</h3>
-				<xf:foreach loop="$installedByVendor" key="$vendor" value="$addOns">
-					<div class="js-vendorGroup">
-						<h4 class="block-formSectionHeader">
-							<span class="collapseTrigger collapseTrigger--block is-active"
-								data-xf-click="toggle"
-								data-xf-init="toggle-storage"
-								data-storage-key="sylphian_layout_addons_{$vendor}"
-								data-target="#js-sylphianAddOns-{$vendor}">
-								{$vendor}
-							</span>
-						</h4>
-						<ol class="block-body block-body--collapsible is-active" id="js-sylphianAddOns-{$vendor}">
-							<xf:foreach loop="$addOns" value="$addOn">
-								<xf:macro id="addon_list_macros::addon_list_item" arg-addOn="{$addOn}" />
-							</xf:foreach>
-						</ol>
-					</div>
-				</xf:foreach>
+				<xf:macro id="vendor_groups" arg-installedByVendor="{$installedByVendor}" />
 			</div>
 		</div>
 	</xf:if>
+</xf:macro>
+
+<xf:macro id="vendor_groups" arg-installedByVendor="!">
+	<xf:foreach loop="$installedByVendor" key="$vendor" value="$addOns">
+		<div class="js-vendorGroup">
+			<h4 class="block-formSectionHeader">
+				<span class="collapseTrigger collapseTrigger--block {{ !is_toggled('sylphian_layout_addons_' . $vendor) ? 'is-active' : '' }}"
+					data-xf-click="toggle"
+					data-xf-init="toggle-storage"
+					data-storage-key="sylphian_layout_addons_{$vendor}"
+					data-storage-type="cookie"
+					data-target="#js-sylphianAddOns-{$vendor}">
+					{$vendor}
+				</span>
+			</h4>
+			<ol class="block-body block-body--collapsible {{ !is_toggled('sylphian_layout_addons_' . $vendor) ? 'is-active' : '' }}" id="js-sylphianAddOns-{$vendor}">
+				<xf:foreach loop="$addOns" value="$addOn">
+					<xf:macro id="addon_list_macros::addon_list_item" arg-addOn="{$addOn}" />
+				</xf:foreach>
+			</ol>
+		</div>
+	</xf:foreach>
 </xf:macro>
